@@ -1,0 +1,10 @@
+# Ignore virtual environment
+.venv/
+
+# Ignore environment variables and credentials
+.env
+credentials.json
+
+# Ignore cache or temporary files
+__pycache__/
+*.pyc
